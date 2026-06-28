@@ -1,0 +1,1 @@
+# EcmSignature\n\nE-signature via Adobe Sign.\n\n## Details\nPlugin for Illinois DCFS. Registered on dcfs_document.
